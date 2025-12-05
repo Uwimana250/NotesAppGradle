@@ -1,0 +1,52 @@
+plugins {
+    id 'application'
+    id 'java'
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.10.0'
+}
+
+application {
+    // If your NotesApp.java is in default package:
+    mainClass = 'NotesApp'
+}
+
+test {
+    useJUnitPlatform()
+}
+plugins {
+    id 'application'
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // Use this for JUnit Jupiter testing
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.10.0'
+}
+
+application {
+    // If your NotesApp.java has no package
+    mainClass = 'NotesApp'
+    // If NotesApp.java is inside a package, e.g., mynotes, 
+use:
+    // mainClass = 'mynotes.NotesApp'
+}
+
+test {
+    useJUnitPlatform()
+}
+application 
+{
+    // Replace 'NotesApp' with your fully qualified class name if you have 
+a package
+    mainClass = "NotesApp"
+}
+
